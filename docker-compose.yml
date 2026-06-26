@@ -1,0 +1,13 @@
+version: '3'
+services:
+  linkforge:
+    image: linkforge/linkforge:latest
+    container_name: linkforge
+    ports:
+      - 5231:5231
+    volumes:
+      - linkforge:/var/opt/linkforge
+    restart: unless-stopped
+
+volumes:
+  linkforge:
